@@ -1,0 +1,10 @@
+# UNOFFICIAL CONCEPT DEMONSTRATION: Search engine indexing is disabled until the studio owner approves launch.
+# To allow indexing in production:
+# 1. Replace "Disallow: /" with "Allow: /" and uncomment the Sitemap line.
+# 2. Set VITE_DEMO_MODE=false and update index.html & vercel.json.
+
+User-agent: *
+Disallow: /
+
+# Allow: /
+# Sitemap: https://your-approved-domain.com/sitemap.xml
